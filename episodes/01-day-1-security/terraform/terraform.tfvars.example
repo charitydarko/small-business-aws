@@ -1,0 +1,10 @@
+aws_region                          = "eu-west-1"
+billing_alarm_region                = "us-east-1"
+project_name                        = "small-business-cloud-stack"
+environment                         = "management"
+owner                               = "your-name-or-team"
+admin_user_name                     = "small-business-admin"
+admin_user_pgp_key                  = "keybase:your-keybase-username"
+budget_email                        = "owner@example.com"
+monthly_budget_limit_usd            = 25
+monthly_billing_alarm_threshold_usd = 20
